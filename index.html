@@ -167,6 +167,36 @@
   }
   </script>
 
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17615424087"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-17615424087');
+  </script>
+  <script>
+    function gtag_report_conversion(url) {
+      var callback = function () {
+        if (typeof(url) != 'undefined') {
+          window.location = url;
+        }
+      };
+      gtag('event', 'conversion', {
+        'send_to': 'AW-17615424087/iDVTCJCL48cdENeU2M9B',
+        'event_callback': callback
+      });
+      return false;
+    }
+    document.addEventListener('click', function(e) {
+      var link = e.target.closest('a[href^="https://wa.me"], a[href^="tel:"]');
+      if (link) {
+        gtag('event', 'conversion', {
+          'send_to': 'AW-17615424087/iDVTCJCL48cdENeU2M9B'
+        });
+      }
+    });
+  </script>
 </head>
 <body>
 
